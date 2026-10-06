@@ -1,6 +1,6 @@
 {
   "name": "vialink-react-native-sdk",
-  "version": "3.3.13",
+  "version": "3.3.14",
   "description": "ViaLink 딥링크 SDK for React Native (네이티브 브릿지)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -24,9 +24,13 @@
     "vialink-react-native-sdk.podspec",
     "README.ko.md"
   ],
+  "homepage": "https://vialink.app/vialink/u5i6ft/vialink-react-native-sdk",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@bitbucket.org/aresjoyinc/vialink-react-native-sdk.git"
+    "url": "git+https://github.com/aresjoydev/vialink-react-native-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aresjoydev/vialink-react-native-sdk/issues"
   },
   "keywords": [
     "react-native",

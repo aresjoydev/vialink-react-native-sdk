@@ -6,19 +6,19 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		QeZchG2GeHigBxcN1/0KV2lX8u8=
+		q5aMA7+0OyuQ0tBvYdLMacti9TQ=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		J2cP9i5zmsWoD6da6jEYBwWFUFU=
+		uTCf20epDwrSZ+M+SBJlBZS5dtg=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		bA2AG+AwXv7zVeDQ3I7l5sv1+MM=
+		utHdH2BRWbUSeUSeuYR+vRrqXkw=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		F8WxM7R/icg2seNpMQ9Z1skyGT0=
+		I9A/oHCGPndXQ54VhZU7uHQo4Mw=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		F8WxM7R/icg2seNpMQ9Z1skyGT0=
+		I9A/oHCGPndXQ54VhZU7uHQo4Mw=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -71,21 +71,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z+kOyU+GZyR6cvIYIXu3uHfse9EZJGGe0qcZoziCJo4=
+			i85ucngSmtNt0iYIZObHKdzCg1dJY+foDZiQ1ryluwU=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RYP0nmN9LbctbHxbelPakFDVoy7Asj2HhteexGzTU/g=
+			Qh6ZrIe04KAkzmk2/3YKJ2dErEU/Sh8HL7p9yH2+oK8=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gHjth9A+O5PzZNMEPs92lm68/Zol/AJ7bKtn/2CVVIQ=
+			r8I07uPUNdKssHintAbI0BXvfQhW0cjqvJI0EnIjVkg=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
@@ -120,7 +120,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gHjth9A+O5PzZNMEPs92lm68/Zol/AJ7bKtn/2CVVIQ=
+			r8I07uPUNdKssHintAbI0BXvfQhW0cjqvJI0EnIjVkg=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>

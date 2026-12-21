@@ -299,9 +299,86 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "dynamicValues",
+            "printedName": "dynamicValues",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11ViaLinkCore04DeepB4DataV13dynamicValuesSaySSGSgvp",
+            "mangledName": "$s11ViaLinkCore04DeepB4DataV13dynamicValuesSaySSGSgvp",
+            "moduleName": "ViaLinkCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11ViaLinkCore04DeepB4DataV13dynamicValuesSaySSGSgvg",
+                "mangledName": "$s11ViaLinkCore04DeepB4DataV13dynamicValuesSaySSGSgvg",
+                "moduleName": "ViaLinkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(path:params:shortCode:linkId:)",
+            "printedName": "init(path:params:shortCode:linkId:dynamicValues:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -365,11 +442,34 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:11ViaLinkCore04DeepB4DataV4path6params9shortCode6linkIdACSS_SDyS2SGSSSgSiSgtcfc",
-            "mangledName": "$s11ViaLinkCore04DeepB4DataV4path6params9shortCode6linkIdACSS_SDyS2SGSSSgSiSgtcfc",
+            "usr": "s:11ViaLinkCore04DeepB4DataV4path6params9shortCode6linkId13dynamicValuesACSS_SDyS2SGSSSgSiSgSaySSGSgtcfc",
+            "mangledName": "$s11ViaLinkCore04DeepB4DataV4path6params9shortCode6linkId13dynamicValuesACSS_SDyS2SGSSSgSiSgSaySSGSgtcfc",
             "moduleName": "ViaLinkCore",
             "declAttributes": [
               "AccessControl"
@@ -2519,6 +2619,89 @@
                 "declKind": "Accessor",
                 "usr": "c:@M@ViaLinkCore@objc(cs)VLDeepLinkData(im)linkId",
                 "mangledName": "$s11ViaLinkCore0ab4DeepB8DataObjCC6linkIdSo8NSNumberCSgvg",
+                "moduleName": "ViaLinkCore",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "dynamicValues",
+            "printedName": "dynamicValues",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@ViaLinkCore@objc(cs)VLDeepLinkData(py)dynamicValues",
+            "mangledName": "$s11ViaLinkCore0ab4DeepB8DataObjCC13dynamicValuesSaySSGSgvp",
+            "moduleName": "ViaLinkCore",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@ViaLinkCore@objc(cs)VLDeepLinkData(im)dynamicValues",
+                "mangledName": "$s11ViaLinkCore0ab4DeepB8DataObjCC13dynamicValuesSaySSGSgvg",
                 "moduleName": "ViaLinkCore",
                 "implicit": true,
                 "declAttributes": [
@@ -5777,198 +5960,205 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "Array",
-      "offset": 1608,
+      "offset": 1505,
       "length": 54,
       "value": "[\"vialink.app\", \"www.vialink.app\", \"edge.vialink.app\"]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "Array",
-      "offset": 1972,
+      "offset": 1869,
       "length": 26,
       "value": "[\"fp\", \"chooser\", \"vl_ct\"]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "StringLiteral",
-      "offset": 2030,
+      "offset": 1927,
       "length": 4,
       "value": "\"fp\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "StringLiteral",
-      "offset": 2071,
+      "offset": 1968,
       "length": 10,
       "value": "\"_dynamic\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "StringLiteral",
-      "offset": 2116,
+      "offset": 2013,
       "length": 8,
       "value": "\"_query\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 2322,
+      "offset": 2219,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeepLinkHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2366,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
       "kind": "Array",
       "offset": 274,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
       "kind": "IntegerLiteral",
       "offset": 340,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
       "kind": "IntegerLiteral",
       "offset": 976,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
       "offset": 264,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
       "offset": 2403,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/Storage.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/Storage.swift",
       "kind": "StringLiteral",
       "offset": 109,
       "length": 18,
       "value": "\"com.vialink.sdk.\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeepLinkData.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeepLinkData.swift",
       "kind": "Dictionary",
-      "offset": 620,
+      "offset": 859,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
       "offset": 1186,
       "length": 14,
       "value": "\"server_error\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
       "offset": 1228,
       "length": 14,
       "value": "\"client_error\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
       "offset": 1274,
       "length": 18,
       "value": "\"invalid_response\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
       "offset": 999,
       "length": 7,
-      "value": "\"3.3.1\""
+      "value": "\"3.3.2\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
       "offset": 1213,
       "length": 21,
       "value": "\"https:\/\/vialink.app\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 1806,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 1869,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 1873,
       "length": 13,
       "value": "1000000000"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 2079,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 2545,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "Array",
       "offset": 2891,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "FloatLiteral",
       "offset": 4367,
       "length": 3,
       "value": "2.0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "Array",
       "offset": 4548,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
-      "offset": 27172,
+      "offset": 27216,
       "length": 8,
       "value": "\"static\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/408479162147\/scratchpad\/stage\/manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
-      "offset": 30620,
+      "offset": 30664,
       "length": 26,
       "value": "\"^[A-Za-z0-9_\\-]{1,100}$\""
     }

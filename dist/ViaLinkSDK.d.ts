@@ -3,6 +3,7 @@ export interface DeepLinkData {
     params: Record<string, string>;
     shortCode?: string;
     linkId?: number;
+    dynamicValues?: string[] | null;
 }
 /**
  * 디퍼드 매칭 실패 정보

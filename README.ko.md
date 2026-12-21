@@ -115,6 +115,10 @@ ViaLinkSDK.shared.onDeferredDeepLink((data, error) => {
 });
 ```
 
+링크 뒤에는 경로 값을 최대 두 칸 붙일 수 있습니다(`https://vialink.app/{slug}/{code}/PARTNER_001/USER_001`).
+`data.dynamicValues`는 칸별 배열(`["PARTNER_001", "USER_001"]`, 값이 없으면 `undefined`/`null`)이고,
+`data.params["_dynamic"]`에는 같은 값이 `/`로 이어져 들어 있습니다.
+
 ### 3. Pull API
 
 ```typescript

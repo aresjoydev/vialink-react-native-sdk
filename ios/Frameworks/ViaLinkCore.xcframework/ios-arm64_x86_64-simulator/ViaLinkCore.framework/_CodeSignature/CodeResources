@@ -10,51 +10,51 @@
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		uTCf20epDwrSZ+M+SBJlBZS5dtg=
+		qpVqe4m/BAkR0tu9S8d0IS1mHA0=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		utHdH2BRWbUSeUSeuYR+vRrqXkw=
+		69WyWB+PJBGRDYUyXHRL5tAYvvQ=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		I9A/oHCGPndXQ54VhZU7uHQo4Mw=
+		GQ6lR/QUVz1c+6KOlrcFyR8ESlM=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		+mN4Xmu/K3gbwu8a/+RlfeADaS0=
+		wUqRDY06lZLB1+TRGqkjWBeCHGE=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		+mN4Xmu/K3gbwu8a/+RlfeADaS0=
+		wUqRDY06lZLB1+TRGqkjWBeCHGE=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0Cf42PQVHsD6UN9oD8a3Ie+pYR8=
+		5GVmESrODS3yH3x9R4rv46JaLXk=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		+mN4Xmu/K3gbwu8a/+RlfeADaS0=
+		wUqRDY06lZLB1+TRGqkjWBeCHGE=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		I9A/oHCGPndXQ54VhZU7uHQo4Mw=
+		GQ6lR/QUVz1c+6KOlrcFyR8ESlM=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		Mnft5jL5HBCGi34IJSIN1HEA5L4=
+		hwemKK7DaRHUyaa8mNyYMKiU53o=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Mnft5jL5HBCGi34IJSIN1HEA5L4=
+		hwemKK7DaRHUyaa8mNyYMKiU53o=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		HLxWrd9aLoyKQwOzrWf0xaMsX4s=
+		XBMim01S31PdvCp9mlTBgu9QXPU=
 		</data>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Mnft5jL5HBCGi34IJSIN1HEA5L4=
+		hwemKK7DaRHUyaa8mNyYMKiU53o=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,84 +71,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i85ucngSmtNt0iYIZObHKdzCg1dJY+foDZiQ1ryluwU=
+			RoVH7LolMA2AhVQYYHsLpMM9DaW/+aqPtme/Zk8caQw=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Qh6ZrIe04KAkzmk2/3YKJ2dErEU/Sh8HL7p9yH2+oK8=
+			W3QQXcvZAarvLvV4vx5kkjEf3xhmc25imf27Fe+jIh0=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r8I07uPUNdKssHintAbI0BXvfQhW0cjqvJI0EnIjVkg=
+			DQtKhMS4WAoPa+ktrFGDrrNx+JoelL2NnSMWj8A0zPM=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v5R6uh9Ny2x/yiUKhf/cGyixmkMCUIjxQK2sbXNCFjw=
+			KYNZtltshLV3WLixvUWPBsGDg3texw7Oz9Y5bvVla2I=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v5R6uh9Ny2x/yiUKhf/cGyixmkMCUIjxQK2sbXNCFjw=
+			KYNZtltshLV3WLixvUWPBsGDg3texw7Oz9Y5bvVla2I=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0QDIfcbItLF6WEfbZndKW368stCcOnNeo8QxiTph/kY=
+			01X6973q9BDlZ/ksP+6Bx0QQXnk1+fOLlfKEEvzkFZs=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v5R6uh9Ny2x/yiUKhf/cGyixmkMCUIjxQK2sbXNCFjw=
+			KYNZtltshLV3WLixvUWPBsGDg3texw7Oz9Y5bvVla2I=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r8I07uPUNdKssHintAbI0BXvfQhW0cjqvJI0EnIjVkg=
+			DQtKhMS4WAoPa+ktrFGDrrNx+JoelL2NnSMWj8A0zPM=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			60ce531eQQDDhUKydqgSC6/UM4vcnDAipWiTzc4JUvg=
+			pfqGpQyT1X3CvW/or12YfDxjlSdu5LkXKlLiYQUfWXQ=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			60ce531eQQDDhUKydqgSC6/UM4vcnDAipWiTzc4JUvg=
+			pfqGpQyT1X3CvW/or12YfDxjlSdu5LkXKlLiYQUfWXQ=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Y9FrZOXFGWGJ/10s02gluNSMj8+rPYlb0MzSbW0Nd0=
+			VndDiHbWJQD3TjBh5D6nsQvRdQA36obehALUdZB9rt8=
 			</data>
 		</dict>
 		<key>Modules/ViaLinkCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			60ce531eQQDDhUKydqgSC6/UM4vcnDAipWiTzc4JUvg=
+			pfqGpQyT1X3CvW/or12YfDxjlSdu5LkXKlLiYQUfWXQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

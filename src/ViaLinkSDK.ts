@@ -9,6 +9,9 @@ export interface DeepLinkData {
   /// 어트리뷰션용 numeric link id (네이티브 SDK가 디퍼드/딥링크 매칭 후 전달).
   /// 네이티브 SDK가 결제 시도에 자동 첨부하므로, JS 측 결제 호출 시 별도 지정 불필요.
   linkId?: number;
+  /// short code 뒤에 붙은 경로 값(최대 2칸). `/{slug}/{code}/A/B` 이면 `['A', 'B']`, 값이 없으면 비어 있다(undefined/null).
+  /// `params['_dynamic']` 에는 같은 값이 `'A/B'` 로 들어 있다.
+  dynamicValues?: string[] | null;
 }
 
 /**

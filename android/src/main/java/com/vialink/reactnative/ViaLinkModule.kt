@@ -300,5 +300,11 @@ private fun DeepLinkData.toWritableMap(): WritableMap {
     shortCode?.let { map.putString("shortCode", it) }
     // 어트리뷰션용 numeric link_id (없으면 키 자체를 누락)
     linkId?.let { map.putInt("linkId", it) }
+    // short code 뒤 경로 값(칸별). 없으면 키 자체를 누락
+    dynamicValues?.let { values ->
+        val array = Arguments.createArray()
+        values.forEach { array.pushString(it) }
+        map.putArray("dynamicValues", array)
+    }
     return map
 }

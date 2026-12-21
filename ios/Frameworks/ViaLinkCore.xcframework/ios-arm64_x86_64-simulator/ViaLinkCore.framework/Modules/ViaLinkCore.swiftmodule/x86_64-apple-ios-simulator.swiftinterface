@@ -15,8 +15,9 @@ public struct DeepLinkData : Swift.Sendable {
   public let params: [Swift.String : Swift.String]
   public let shortCode: Swift.String?
   public let linkId: Swift.Int?
+  public let dynamicValues: [Swift.String]?
   #if compiler(>=5.3) && $NonescapableTypes
-  public init(path: Swift.String, params: [Swift.String : Swift.String] = [:], shortCode: Swift.String? = nil, linkId: Swift.Int? = nil)
+  public init(path: Swift.String, params: [Swift.String : Swift.String] = [:], shortCode: Swift.String? = nil, linkId: Swift.Int? = nil, dynamicValues: [Swift.String]? = nil)
   #endif
 }
 public struct DeferredError : Swift.Error, Swift.Sendable, Swift.Equatable {
@@ -82,6 +83,7 @@ public enum PaymentError : Swift.Error, Foundation.LocalizedError, Swift.Sendabl
   @objc final public let params: [Swift.String : Swift.String]
   @objc final public let shortCode: Swift.String?
   @objc final public let linkId: Foundation.NSNumber?
+  @objc final public let dynamicValues: [Swift.String]?
   @objc deinit
 }
 @_hasMissingDesignatedInitializers @objc(VLDeferredError) public class ViaLinkDeferredErrorObjC : ObjectiveC.NSObject, @unchecked Swift.Sendable {

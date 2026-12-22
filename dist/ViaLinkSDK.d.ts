@@ -18,8 +18,8 @@ export interface DeepLinkData {
  *   - `'client_error'`: HTTP 4xx (429 할당량 초과 포함) — 재시도 불가, 즉시 실패
  *   - `'invalid_response'`: 응답 JSON 파싱 실패
  *   - `'unknown'`: 그 외 모든 예외
- * - `retryable`은 항상 `false`다. 디퍼드 매칭은 기기당 1회(fire-once)만 수행하므로
- *   실패하더라도 다음 앱 실행에서 자동 재시도하지 않는다. (필드는 호환성을 위해 유지)
+ * - `retryable`은 항상 `false`다. (필드는 호환성을 위해 유지)
+ *   iOS에서 오프라인으로 보류된 매칭은 이 값과 무관하게 SDK가 연결된 뒤 이어서 시도한다.
  */
 export interface DeferredError {
     code: 'timeout' | 'network' | 'server_error' | 'client_error' | 'invalid_response' | 'unknown';
@@ -126,11 +126,14 @@ export declare class ViaLinkSDK {
      * });
      * ```
      *
-     * 콜백은 멱등성을 보장합니다 (총 1회 호출).
-     * 디퍼드 매칭은 기기당 1회(fire-once)만 수행하므로, 실패하더라도 다음 앱 실행에서 자동 재시도하지 않습니다(`error.retryable`은 항상 false).
+     * 콜백은 보통 1회만 호출됩니다. 예외로 iOS에서 네트워크가 연결되지 않아 매칭이 보류된 경우
+     * (예: 중국 판매 아이폰의 무선 데이터 권한 팝업)에는 `timeout` 뒤에 연결되어 매칭에 성공하면
+     * `data`와 함께 한 번 더 호출됩니다. 이때 사용자가 이미 앱을 사용 중일 수 있습니다.
+     * 그 밖의 실패는 다시 시도하지 않습니다(`error.retryable`은 항상 false).
      */
     onDeferredDeepLink(callback: (data: DeepLinkData | null, error: DeferredError | null) => void): void;
     private _handleDeferredOnce;
+    private _awaitLateDeferred;
     private _flushPendingDeepLink;
     private _startDeepLinkLoop;
     /**

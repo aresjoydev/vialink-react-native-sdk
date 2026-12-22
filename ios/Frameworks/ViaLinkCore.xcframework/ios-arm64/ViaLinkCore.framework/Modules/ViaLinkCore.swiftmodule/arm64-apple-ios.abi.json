@@ -27,8 +27,29 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ViaLinkCore"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ViaLinkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ViaLinkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Network",
+        "printedName": "Network",
         "declKind": "Import",
         "moduleName": "ViaLinkCore"
       },
@@ -6009,6 +6030,13 @@
       "value": "2"
     },
     {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/DeferredMatchRunner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1143,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/EventTracker.swift",
       "kind": "Array",
       "offset": 274,
@@ -6030,6 +6058,27 @@
       "value": "30"
     },
     {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 252,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1730,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1765,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
       "offset": 264,
@@ -6038,10 +6087,24 @@
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1928,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 2403,
+      "offset": 2690,
       "length": 1,
       "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/NetworkClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2729,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Internal\/Storage.swift",
@@ -6059,22 +6122,29 @@
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1300,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1186,
+      "offset": 1417,
       "length": 14,
       "value": "\"server_error\""
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1228,
+      "offset": 1459,
       "length": 14,
       "value": "\"client_error\""
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1274,
+      "offset": 1505,
       "length": 18,
       "value": "\"invalid_response\""
     },
@@ -6083,82 +6153,68 @@
       "kind": "StringLiteral",
       "offset": 999,
       "length": 7,
-      "value": "\"3.3.2\""
+      "value": "\"3.3.3\""
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
-      "offset": 1213,
+      "offset": 1274,
       "length": 21,
       "value": "\"https:\/\/vialink.app\""
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 1806,
+      "offset": 1966,
       "length": 1,
       "value": "5"
-    },
-    {
-      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1869,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1873,
-      "length": 13,
-      "value": "1000000000"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 2079,
+      "offset": 2160,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 2545,
+      "offset": 2626,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "Array",
-      "offset": 2891,
+      "offset": 2972,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "FloatLiteral",
-      "offset": 4367,
+      "offset": 4448,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "Array",
-      "offset": 4548,
+      "offset": 4629,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
-      "offset": 27216,
+      "offset": 26845,
       "length": 8,
       "value": "\"static\""
     },
     {
       "filePath": "\/Users\/hong\/sources\/vialink-manager\/sdk\/ios-sdk\/Sources\/ViaLinkCore\/ViaLinkSDK.swift",
       "kind": "StringLiteral",
-      "offset": 30664,
+      "offset": 30293,
       "length": 26,
       "value": "\"^[A-Za-z0-9_\\-]{1,100}$\""
     }

@@ -1,6 +1,6 @@
 {
   "name": "vialink-react-native-sdk",
-  "version": "3.3.16",
+  "version": "3.3.17",
   "description": "ViaLink 딥링크 SDK for React Native (네이티브 브릿지)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,6 +20,9 @@
   "files": [
     "dist/",
     "android/",
+    "!android/build",
+    "!android/.gradle",
+    "!android/local.properties",
     "ios/",
     "vialink-react-native-sdk.podspec",
     "README.ko.md"
